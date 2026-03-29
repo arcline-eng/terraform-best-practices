@@ -64,3 +64,17 @@ module "alb" {
     Environment = "prod"
   }
 }
+
+module "compute" {
+  source = "../modules/compute"
+
+  name        = var.name
+  environment = "prod"
+
+  instance_type  = var.instance_type
+  instance_count = var.instance_count
+
+  vpc_id                 = module.network.vpc_id
+  subnet_ids             = module.network.public_subnet_ids
+  alb_security_group_ids = [module.alb.security_group_id]
+}

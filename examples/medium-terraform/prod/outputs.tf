@@ -17,3 +17,13 @@ output "alb_arn" {
   description = "ARN of the ALB"
   value       = module.alb.arn
 }
+
+output "instance_ids" {
+  description = "List of EC2 instance IDs"
+  value       = module.compute.instance_ids
+}
+
+output "instance_private_ips" {
+  description = "List of EC2 instance private IPs"
+  value       = module.compute.private_ips
+}
