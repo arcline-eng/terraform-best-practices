@@ -81,7 +81,7 @@ data "aws_secretsmanager_secret_version" "db_password" {
 # Use the secret without persisting it to state
 resource "aws_db_instance" "example" {
   engine         = "mysql"
-  instance_class = "db.t3.micro"
+  instance_class = "db.r7i.large"
   name           = "exampledb"
   username       = "admin"
 
