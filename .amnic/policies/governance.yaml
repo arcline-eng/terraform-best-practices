@@ -1,0 +1,9 @@
+id: customer.pr-cost-alert
+name: PR Cost Increase Alert
+description: Alert when any pull request's infrastructure changes result in a total
+  cost increase of more than $10/month. This policy will trigger on the aggregate
+  cost impact across all resources in the PR diff.
+severity: warn
+rule:
+  type: cost_increase_total
+  threshold_usd: '10'
