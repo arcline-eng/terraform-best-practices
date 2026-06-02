@@ -13,5 +13,6 @@
 * [Code styling](code-styling.md)
 * [FAQ](faq.md)
 * [References](references.md)
+* [State management](state-management.md)
 * [Writing Terraform configurations](writing-terraform-configurations.md)
 * [Workshop](workshop.md)
